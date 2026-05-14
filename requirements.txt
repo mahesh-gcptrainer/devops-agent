@@ -1,0 +1,5 @@
+functions-framework==3.*
+cloudevents==1.*
+google-genai>=0.8.0
+google-cloud-compute>=1.19.0
+google-auth>=2.30.0
